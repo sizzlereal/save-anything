@@ -1,0 +1,610 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		140D810430B2092E002F5232 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 140D810330B2092E002F5232 /* AppDelegate.swift */; };
+		140D810830B2092E002F5232 /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 140D810630B2092E002F5232 /* Main.html */; };
+		140D810A30B2092E002F5232 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 140D810930B2092E002F5232 /* Icon.png */; };
+		140D810C30B2092E002F5232 /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 140D810B30B2092E002F5232 /* Style.css */; };
+		140D810E30B2092E002F5232 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 140D810D30B2092E002F5232 /* SceneDelegate.swift */; };
+		140D811030B2092E002F5232 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 140D810F30B2092E002F5232 /* ViewController.swift */; };
+		140D811330B2092E002F5232 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 140D811130B2092E002F5232 /* LaunchScreen.storyboard */; };
+		140D811630B2092E002F5232 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 140D811430B2092E002F5232 /* Main.storyboard */; };
+		140D811E30B2092F002F5232 /* Save Anything Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 140D811D30B2092F002F5232 /* Save Anything Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		140D812330B2092F002F5232 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 140D812230B2092F002F5232 /* SafariWebExtensionHandler.swift */; };
+		140D812530B2092F002F5232 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 140D811730B2092F002F5232 /* Assets.xcassets */; };
+		140D813330B2092F002F5232 /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 140D813030B2092F002F5232 /* background.js */; };
+		140D813430B2092F002F5232 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 140D813130B2092F002F5232 /* manifest.json */; };
+		140D813530B2092F002F5232 /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = 140D813230B2092F002F5232 /* content.js */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		140D811F30B2092F002F5232 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 140D80F830B2092E002F5232 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 140D811C30B2092F002F5232;
+			remoteInfo = "Save Anything Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		140D812B30B2092F002F5232 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				140D811E30B2092F002F5232 /* Save Anything Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		140D810030B2092E002F5232 /* Save Anything.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Save Anything.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		140D810330B2092E002F5232 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		140D810730B2092E002F5232 /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		140D810930B2092E002F5232 /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		140D810B30B2092E002F5232 /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		140D810D30B2092E002F5232 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		140D810F30B2092E002F5232 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		140D811230B2092E002F5232 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		140D811530B2092E002F5232 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		140D811730B2092F002F5232 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		140D811830B2092F002F5232 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		140D811D30B2092F002F5232 /* Save Anything Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Save Anything Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		140D812230B2092F002F5232 /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		140D812430B2092F002F5232 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		140D813030B2092F002F5232 /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = "../../../Save Anything/Save Anything Extension/Resources/background.js"; sourceTree = "<group>"; };
+		140D813130B2092F002F5232 /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = "../../../Save Anything/Save Anything Extension/Resources/manifest.json"; sourceTree = "<group>"; };
+		140D813230B2092F002F5232 /* content.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = content.js; path = "../../../Save Anything/Save Anything Extension/Resources/content.js"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		140D80FD30B2092E002F5232 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		140D811A30B2092F002F5232 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		140D80F730B2092E002F5232 = {
+			isa = PBXGroup;
+			children = (
+				140D810230B2092E002F5232 /* Save Anything */,
+				140D812130B2092F002F5232 /* Save Anything Extension */,
+				140D810130B2092E002F5232 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		140D810130B2092E002F5232 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				140D810030B2092E002F5232 /* Save Anything.app */,
+				140D811D30B2092F002F5232 /* Save Anything Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		140D810230B2092E002F5232 /* Save Anything */ = {
+			isa = PBXGroup;
+			children = (
+				140D810330B2092E002F5232 /* AppDelegate.swift */,
+				140D810D30B2092E002F5232 /* SceneDelegate.swift */,
+				140D810F30B2092E002F5232 /* ViewController.swift */,
+				140D811130B2092E002F5232 /* LaunchScreen.storyboard */,
+				140D811430B2092E002F5232 /* Main.storyboard */,
+				140D811730B2092F002F5232 /* Assets.xcassets */,
+				140D811830B2092F002F5232 /* Info.plist */,
+				140D810530B2092E002F5232 /* Resources */,
+			);
+			path = "Save Anything";
+			sourceTree = "<group>";
+		};
+		140D810530B2092E002F5232 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				140D810630B2092E002F5232 /* Main.html */,
+				140D810930B2092E002F5232 /* Icon.png */,
+				140D810B30B2092E002F5232 /* Style.css */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		140D812130B2092F002F5232 /* Save Anything Extension */ = {
+			isa = PBXGroup;
+			children = (
+				140D812F30B2092F002F5232 /* Resources */,
+				140D812230B2092F002F5232 /* SafariWebExtensionHandler.swift */,
+				140D812430B2092F002F5232 /* Info.plist */,
+			);
+			path = "Save Anything Extension";
+			sourceTree = "<group>";
+		};
+		140D812F30B2092F002F5232 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				140D813030B2092F002F5232 /* background.js */,
+				140D813130B2092F002F5232 /* manifest.json */,
+				140D813230B2092F002F5232 /* content.js */,
+			);
+			name = Resources;
+			path = "Save Anything Extension";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		140D80FF30B2092E002F5232 /* Save Anything */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 140D812C30B2092F002F5232 /* Build configuration list for PBXNativeTarget "Save Anything" */;
+			buildPhases = (
+				140D80FC30B2092E002F5232 /* Sources */,
+				140D80FD30B2092E002F5232 /* Frameworks */,
+				140D80FE30B2092E002F5232 /* Resources */,
+				140D812B30B2092F002F5232 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				140D812030B2092F002F5232 /* PBXTargetDependency */,
+			);
+			name = "Save Anything";
+			packageProductDependencies = (
+			);
+			productName = "Save Anything";
+			productReference = 140D810030B2092E002F5232 /* Save Anything.app */;
+			productType = "com.apple.product-type.application";
+		};
+		140D811C30B2092F002F5232 /* Save Anything Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 140D812830B2092F002F5232 /* Build configuration list for PBXNativeTarget "Save Anything Extension" */;
+			buildPhases = (
+				140D811930B2092F002F5232 /* Sources */,
+				140D811A30B2092F002F5232 /* Frameworks */,
+				140D811B30B2092F002F5232 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Save Anything Extension";
+			packageProductDependencies = (
+			);
+			productName = "Save Anything Extension";
+			productReference = 140D811D30B2092F002F5232 /* Save Anything Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		140D80F830B2092E002F5232 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					140D80FF30B2092E002F5232 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					140D811C30B2092F002F5232 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = 140D80FB30B2092E002F5232 /* Build configuration list for PBXProject "Save Anything" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 140D80F730B2092E002F5232;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 140D810130B2092E002F5232 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				140D80FF30B2092E002F5232 /* Save Anything */,
+				140D811C30B2092F002F5232 /* Save Anything Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		140D80FE30B2092E002F5232 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				140D810A30B2092E002F5232 /* Icon.png in Resources */,
+				140D811630B2092E002F5232 /* Main.storyboard in Resources */,
+				140D811330B2092E002F5232 /* LaunchScreen.storyboard in Resources */,
+				140D810830B2092E002F5232 /* Main.html in Resources */,
+				140D812530B2092F002F5232 /* Assets.xcassets in Resources */,
+				140D810C30B2092E002F5232 /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		140D811B30B2092F002F5232 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				140D813530B2092F002F5232 /* content.js in Resources */,
+				140D813430B2092F002F5232 /* manifest.json in Resources */,
+				140D813330B2092F002F5232 /* background.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		140D80FC30B2092E002F5232 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				140D811030B2092E002F5232 /* ViewController.swift in Sources */,
+				140D810430B2092E002F5232 /* AppDelegate.swift in Sources */,
+				140D810E30B2092E002F5232 /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		140D811930B2092F002F5232 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				140D812330B2092F002F5232 /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		140D812030B2092F002F5232 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 140D811C30B2092F002F5232 /* Save Anything Extension */;
+			targetProxy = 140D811F30B2092F002F5232 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		140D810630B2092E002F5232 /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				140D810730B2092E002F5232 /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		140D811130B2092E002F5232 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				140D811230B2092E002F5232 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		140D811430B2092E002F5232 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				140D811530B2092E002F5232 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		140D812630B2092F002F5232 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		140D812730B2092F002F5232 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		140D812930B2092F002F5232 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Save Anything Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Save Anything Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Sean Patterson, Euro Digital Partners LLC";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sean.saveanything.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		140D812A30B2092F002F5232 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Save Anything Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Save Anything Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Sean Patterson, Euro Digital Partners LLC";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sean.saveanything.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		140D812D30B2092F002F5232 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Save Anything/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Save Anything";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sean.saveanything;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		140D812E30B2092F002F5232 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Save Anything/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Save Anything";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sean.saveanything;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		140D80FB30B2092E002F5232 /* Build configuration list for PBXProject "Save Anything" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				140D812630B2092F002F5232 /* Debug */,
+				140D812730B2092F002F5232 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		140D812830B2092F002F5232 /* Build configuration list for PBXNativeTarget "Save Anything Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				140D812930B2092F002F5232 /* Debug */,
+				140D812A30B2092F002F5232 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		140D812C30B2092F002F5232 /* Build configuration list for PBXNativeTarget "Save Anything" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				140D812D30B2092F002F5232 /* Debug */,
+				140D812E30B2092F002F5232 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 140D80F830B2092E002F5232 /* Project object */;
+}

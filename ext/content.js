@@ -52,6 +52,9 @@
     #__sa_menu div:hover { background: #0a84ff; }
     #__sa_menu .sa_dim { opacity: .55; cursor: default; }
     #__sa_menu .sa_dim:hover { background: none; }
+    #__sa_menu.sa_touch { font-size: 17px; min-width: 270px; border-radius: 14px; }
+    #__sa_menu.sa_touch div { padding: 13px 16px; border-radius: 9px; }
+    #__sa_menu .sa_head { font-weight: 600; }
     #__sa_toast { position: fixed; right: 16px; bottom: 16px; z-index: 2147483647; background: #1c1c1e; color: #fff;
       font: 13px -apple-system, system-ui, sans-serif; padding: 10px 14px; border-radius: 8px; box-shadow: 0 6px 24px rgba(0,0,0,.45); }
     #__sa_dialog { position: fixed; inset: 0; z-index: 2147483647; background: rgba(0,0,0,.4); display: flex; align-items: center; justify-content: center;
@@ -390,5 +393,52 @@
   }
   if (rt && rt.onMessage) rt.onMessage.addListener(msg => {
     if (msg && msg.__saAction && Date.now() - lastRC < 120000) handleAction(msg.__saAction);
+    if (msg && msg.__saMenu) showToolbarMenu();
   });
+
+  // ---------- 7. Toolbar button: iPhone and iPad have no right-click, so tapping Save Anything ----------
+  // in Safari's toolbar shows the download choices on the page instead. Works on the Mac too.
+  async function showToolbarMenu() {
+    closeMenu();
+    const m = pageMedia();
+    const menu = document.createElement('div'); menu.id = '__sa_menu';
+    if (matchMedia('(pointer: coarse)').matches) menu.className = 'sa_touch';
+    const add = (label, fn, cls, before) => {
+      const d = document.createElement('div'); d.textContent = label;
+      if (cls) d.className = cls;
+      if (fn) d.onclick = e => { e.stopPropagation(); closeMenu(); fn(); };
+      menu.insertBefore(d, before || null); return d;
+    };
+    const place = () => {
+      menu.style.left = Math.max(8, (innerWidth - menu.offsetWidth) / 2) + 'px';
+      menu.style.top = Math.max(12, (innerHeight - menu.offsetHeight) / 3) + 'px';
+    };
+    add('Save Anything', null, 'sa_dim sa_head');
+    const cancel = add('Cancel', () => {});
+    document.documentElement.appendChild(menu);
+    if (!m.mp4.length && !m.hls.length) { add('No video found on this page', null, 'sa_dim', cancel); place(); return; }
+    const seen = new Set();
+    for (const u of m.mp4) {
+      const h = height(u); if (seen.has(h)) continue; seen.add(h);
+      add(h ? `Download ${h}p` : 'Download video', () => handleAction(h ? 'q' + h : 'best'), null, cancel);
+    }
+    const copy = add('Copy video address', () => handleAction('copy'), null, cancel);
+    add('Open video in new tab', () => handleAction('tab'), null, cancel);
+    place();
+    if (m.hls.length) {
+      const loading = add('Looking for other qualities…', null, 'sa_dim', copy); place();
+      for (const master of m.hls) {
+        try {
+          const variants = await hlsVariants(master);
+          if (!menu.isConnected) return;
+          for (const v of variants) {
+            if (seen.has(v.height)) continue; seen.add(v.height);
+            add(`Download ${v.height}p (assembled)`, () => handleAction('q' + v.height), null, loading);
+          }
+          if (variants.length) break;
+        } catch (err) { console.warn('Save Anything: HLS', err); }
+      }
+      loading.remove(); place();
+    }
+  }
 })();

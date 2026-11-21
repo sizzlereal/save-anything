@@ -34,3 +34,9 @@ api.runtime.onMessage.addListener((msg, sender, sendResponse) => {
     .catch(e => sendResponse({ error: String(e) }));
   return true;
 });
+
+// Toolbar button (the only way in on iPhone/iPad): ask the page to show the download menu.
+const action = api.action || api.browserAction;
+if (action && action.onClicked) action.onClicked.addListener(tab => {
+  if (tab) api.tabs.sendMessage(tab.id, { __saMenu: true }, { frameId: 0 });
+});
