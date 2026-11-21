@@ -284,7 +284,11 @@
       if (!name) return;
       toast('Downloading…', true);
       deliver(await getBlob(), name);
-      toast('Saved: ' + name);
+      if (matchMedia('(pointer: coarse)').matches) {
+        // iPhone/iPad: Safari asks View or Download. View can't play this in-memory copy, so say which to pick.
+        toast('Tap Download. To watch it now, use "Open video in new tab" instead of View.', true);
+        setTimeout(() => document.getElementById('__sa_toast')?.remove(), 12000);
+      } else toast('Saved: ' + name);
     } catch (err) {
       console.warn('Save Anything:', err);
       if (fallbackUrl && !/refused/.test(String(err && err.message))) { toast('Could not fetch directly; opening file (press ⌘S)'); window.open(fallbackUrl, '_blank'); }

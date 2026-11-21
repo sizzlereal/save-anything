@@ -20,6 +20,7 @@
 		14F469223093DB0500DFAC4E /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 14F4691F3093DB0500DFAC4E /* background.js */; };
 		14F469233093DB0500DFAC4E /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 14F469203093DB0500DFAC4E /* manifest.json */; };
 		14F469243093DB0500DFAC4E /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = 14F469213093DB0500DFAC4E /* content.js */; };
+		552BF90C038740E3AC84AC23 /* images in Resources */ = {isa = PBXBuildFile; fileRef = 5F208F8486E24A108470844F /* images */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -63,6 +64,7 @@
 		14F4691F3093DB0500DFAC4E /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = Resources/background.js; sourceTree = "<group>"; };
 		14F469203093DB0500DFAC4E /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = Resources/manifest.json; sourceTree = "<group>"; };
 		14F469213093DB0500DFAC4E /* content.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = content.js; path = Resources/content.js; sourceTree = "<group>"; };
+		5F208F8486E24A108470844F /* images */ = {isa = PBXFileReference; lastKnownFileType = folder; name = images; path = Resources/images; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -141,6 +143,7 @@
 				14F4691F3093DB0500DFAC4E /* background.js */,
 				14F469203093DB0500DFAC4E /* manifest.json */,
 				14F469213093DB0500DFAC4E /* content.js */,
+				5F208F8486E24A108470844F /* images */,
 			);
 			name = Resources;
 			path = "Save Anything Extension";
@@ -246,6 +249,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				14F469243093DB0500DFAC4E /* content.js in Resources */,
+				552BF90C038740E3AC84AC23 /* images in Resources */,
 				14F469233093DB0500DFAC4E /* manifest.json in Resources */,
 				14F469223093DB0500DFAC4E /* background.js in Resources */,
 			);

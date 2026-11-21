@@ -21,6 +21,7 @@
 		140D813330B2092F002F5232 /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 140D813030B2092F002F5232 /* background.js */; };
 		140D813430B2092F002F5232 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 140D813130B2092F002F5232 /* manifest.json */; };
 		140D813530B2092F002F5232 /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = 140D813230B2092F002F5232 /* content.js */; };
+		A0DEA8F79F0748BC91DA2621 /* images in Resources */ = {isa = PBXBuildFile; fileRef = 65B46078DCF24FF3ABAEAAF9 /* images */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -65,6 +66,7 @@
 		140D813030B2092F002F5232 /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = "../../../Save Anything/Save Anything Extension/Resources/background.js"; sourceTree = "<group>"; };
 		140D813130B2092F002F5232 /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = "../../../Save Anything/Save Anything Extension/Resources/manifest.json"; sourceTree = "<group>"; };
 		140D813230B2092F002F5232 /* content.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = content.js; path = "../../../Save Anything/Save Anything Extension/Resources/content.js"; sourceTree = "<group>"; };
+		65B46078DCF24FF3ABAEAAF9 /* images */ = {isa = PBXFileReference; lastKnownFileType = folder; name = images; path = "../../../Save Anything/Save Anything Extension/Resources/images"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -144,6 +146,7 @@
 				140D813030B2092F002F5232 /* background.js */,
 				140D813130B2092F002F5232 /* manifest.json */,
 				140D813230B2092F002F5232 /* content.js */,
+				65B46078DCF24FF3ABAEAAF9 /* images */,
 			);
 			name = Resources;
 			path = "Save Anything Extension";
@@ -249,6 +252,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				140D813530B2092F002F5232 /* content.js in Resources */,
+				A0DEA8F79F0748BC91DA2621 /* images in Resources */,
 				140D813430B2092F002F5232 /* manifest.json in Resources */,
 				140D813330B2092F002F5232 /* background.js in Resources */,
 			);
